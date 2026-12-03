@@ -1,9 +1,9 @@
 {
   "pluginId": "neodex.grattciel",
   "repo": "NDesumeur/neodex-plugin-grattciel",
-  "version": "1.2.0",
-  "sha256": "be21d8d159e2b1cf0520d9a36d2bcf9356cee7a6d0ac541c12ba9952b5fe1a2e",
-  "approvedAt": "2026-11-25T17:16:42.735Z",
+  "version": "1.2.1",
+  "sha256": "34fc1a7a7334654f75088cce88f317ff6c25d90837a81891de1bd315807c5503",
+  "approvedAt": "2026-12-03T13:21:54.514Z",
   "neobase": ">=4.0.0",
-  "signature": "O0GqJ6SStdEhcTjzMPSUSH75x5rtyyk4NlCnTcMd1TT5Z/jP0yyImT50l6y3DyMmQQgpf2Yxa4s7SQ4yQj5DBg=="
+  "signature": "lld/xA5f1GzNhVl4bxXwNJLit0tl8H+/H14Y4aLTUUZZHVoRPOBDnevg+bpYjS2pKFK/I0Pn7OxysWWi23+xDA=="
 }
